@@ -11,16 +11,16 @@ if not vis.ui then
   return {}
 end
 
-Entry = require("vis-oil.models.entry")
-Utils = require("vis-oil.utils")
-Shell = require("vis-oil.shell")
-Instance = require("vis-oil.instance")
-Help = require("vis-oil.help")
-SourceDestination = require("vis-oil.models.srcdst")
-FileAction = require("vis-oil.fileaction")
-Actions = require("vis-oil.models.actions")
-BufferCache = require("vis-oil.models.buffer_cache")
-Evaluation = require("vis-oil.evaluation")
+Entry = require("plugins.vis-oil.models.entry")
+Utils = require("plugins.vis-oil.utils")
+Shell = require("plugins.vis-oil.shell")
+Instance = require("plugins.vis-oil.instance")
+Help = require("plugins.vis-oil.help")
+SourceDestination = require("plugins.vis-oil.models.srcdst")
+FileAction = require("plugins.vis-oil.fileaction")
+Actions = require("plugins.vis-oil.models.actions")
+BufferCache = require("plugins.vis-oil.models.buffer_cache")
+Evaluation = require("plugins.vis-oil.evaluation")
 
 
 ---Main class for oil

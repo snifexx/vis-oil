@@ -1,1 +1,1 @@
-return require("vis-oil.oil")
+return require("plugins.vis-oil.oil")
