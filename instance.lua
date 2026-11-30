@@ -321,6 +321,7 @@ function instance:init()
 
   self.window:map(vis.modes.NORMAL, self.oil.keybinds.print_cwd, function()
     self.message = self.cwd
+    os.execute('echo -n ' .. self.cwd .. ' | vis-clipboard --copy')
   end)
 end
 

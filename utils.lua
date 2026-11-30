@@ -1,4 +1,4 @@
-require("vis-oil.models.entry")
+require("plugins.vis-oil.models.entry")
 local M = {}
 
 ---@param int integer
